@@ -73,3 +73,14 @@ response = classifier.invoke({
     "questions": {"urgent": ..., "department": ..., "frustration": ...},
 })
 ```
+
+## Choosing between Jev and traditional LLMs
+* Jev - fast decisions, no written text: cheap and fast
+    * E.g., triage & model routing - a good use case for Jev
+    * E.g., Tool call gating (i.e., is the tool risky) - especially useful for coding agents. Extremely useful task for Jev.
+    * E.g., bug reports (classification, severity, topic)
+* Use case in practice: Real-time, high volume jobs
+* Where Jev does not fit
+    * Writing
+    * Image, audio, video
+    * Open questions
